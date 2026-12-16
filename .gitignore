@@ -1,0 +1,33 @@
+# Secrets & lokale Konfiguration
+.env
+.env.azure
+*.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Logs & Artefakte
+logs/
+*.log
+infra/**/*.json
+!infra/**/bicepconfig.json
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
